@@ -1,0 +1,2 @@
+SUPABASE_URL=https://eqxvpvmhhacerrniunjo.supabase.co
+SUPABASE_ANON_KEY=sb_publishable_yd8QfIS1-QZeVU6GSSuG6g_5jmsXZML

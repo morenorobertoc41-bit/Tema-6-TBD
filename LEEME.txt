@@ -1,0 +1,9 @@
+CONFIGURACIÓN SUPABASE - REFACCIONARIA DEL CENTRO
+
+Estos datos corresponden a la configuración Supabase que ya estaba integrada en el código Flutter recibido. El archivo url.txt contiene la URL del proyecto y la clave publicable (anon).
+
+La aplicación conserva la tabla para mantener compatibilidad con la base de datos existente. Sus columnas utilizadas por el código son: id, codigo, nombre, categoria, descripcion, unidad, cantidad, stock_minimo y ubicacion. En la interfaz se muestran como refacciones automotrices.
+
+IMPORTANTE: la clave publishable/anon está diseñada para usarse desde aplicaciones cliente, pero los permisos reales deben controlarse con Row Level Security (RLS) y políticas apropiadas. Nunca agregues una clave service_role a una app móvil.
+
+
